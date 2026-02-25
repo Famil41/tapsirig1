@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main() {
+    char ad[50];
+    char fenn[50];
+    int bal;
+    printf("Adinizi daxil edin: ");
+    scanf("%s", ad);
+    printf("Fenni daxil edin: ");
+    scanf("%s", fenn);
+    printf("Balinizi daxil edin: ");
+    scanf("%d", &bal);
+    printf("\n--- Daxil edilen melumatlar ---\n");
+    printf("Ad: %s\n", ad);
+    printf("Fenn: %s\n", fenn);
+    printf("Bal: %d\n", bal);
+    return 0;
+}
